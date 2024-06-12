@@ -18,7 +18,8 @@ We achieved this by incorporating the library and optimized prompt packs tailore
 These prompt packs are model-specific and integrated into the connectors used to interface with the models. 
 Switching models or connector families requires loading and utilizing a new optimized prompt pack.
 
-## Check out the videos page in this Wiki.
+## Useful information
+Check out the videos page in this Wiki
 
 ## Python Version
 There is also a Python version of this library from the team at Open Agentic Labs.
