@@ -48,4 +48,7 @@
 7. **Optional: Configure Task Runners**
    - You can set up tasks to automate build and run commands. Create a `tasks.json` file in the `.vscode` directory with the desired configurations.
 
-By following these steps, you can get started with the `OpenAgenticLabs.LLMZeroPrompt` project in Visual Studio Code.
+
+## Getting Started with Visual Studio Code and the NuGet packages
+To get started using the LLM Zero Prompt libraries using NuGet packages, here is a video, that will walk you through the process: https://bit.ly/3z6Vgmk 
+
